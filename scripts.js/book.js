@@ -48,17 +48,17 @@ const salonServices = [
     bookingLink:
       "https://www.bokadirekt.se/boka-tjanst/igho-godwin-38420/saxklippning-1304764?ss=1304764&utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZnRzaAVa_YZleHRuA2FlbQIxMQBwZG9mAmZkaWQWURvzA0Jt7hXVCQvnHciOKbbAseaiMXNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp9YeNQHr5jcFFquqqfzg781YNZ49RziC5FeynBYc5V99WcMZln0JZiB6qEQZ_aem_yAFVHe4tgKqqZtsy2YwvzA",
   },
-  {
-    id: "srv_Long_Haircut",
-    name: "Long & Thick Haircut",
-    duration: "75 mins",
-    price: 799,
-    description:
-      "For longer, thicker or more time-intensive hair. Final price depends on the work required",
-    category: "haircuts",
-    bookingLink:
-      "https://www.bokadirekt.se/boka-tjanst/igho-godwin-38420/lang-och-tjock-frisyr-1303521?ss=1303521&utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZnRzaAVa_f1leHRuA2FlbQIxMQBwZG9mAmZkaWQWURvzA0Jt7hXVCQvnHciOKbbAseaiMXNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp9YeNQHr5jcFFquqqfzg781YNZ49RziC5FeynBYc5V99WcMZln0JZiB6qEQZ_aem_yAFVHe4tgKqqZtsy2YwvzA",
-  },
+  // {
+  //   id: "srv_Long_Haircut",
+  //   name: "Long & Thick Haircut",
+  //   duration: "75 mins",
+  //   price: 799,
+  //   description:
+  //     "For longer, thicker or more time-intensive hair. Final price depends on the work required",
+  //   category: "haircuts",
+  //   bookingLink:
+  //     "https://www.bokadirekt.se/boka-tjanst/igho-godwin-38420/lang-och-tjock-frisyr-1303521?ss=1303521&utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZnRzaAVa_f1leHRuA2FlbQIxMQBwZG9mAmZkaWQWURvzA0Jt7hXVCQvnHciOKbbAseaiMXNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp9YeNQHr5jcFFquqqfzg781YNZ49RziC5FeynBYc5V99WcMZln0JZiB6qEQZ_aem_yAFVHe4tgKqqZtsy2YwvzA",
+  // },
   {
     id: "srv_Haircut_Beard_Trim",
     name: "Haircut & Beard Trim",
@@ -70,17 +70,17 @@ const salonServices = [
     bookingLink:
       "https://www.bokadirekt.se/boka-tjanst/igho-godwin-38420/harklippning-och-skaggtrimning-1304781?ss=1304781&utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZnRzaAVa_lRleHRuA2FlbQIxMQBwZG9mAmZkaWQWURvzA0Jt7hXVCQvnHciOKbbAseaiMXNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp9YeNQHr5jcFFquqqfzg781YNZ49RziC5FeynBYc5V99WcMZln0JZiB6qEQZ_aem_yAFVHe4tgKqqZtsy2YwvzA",
   },
-  {
-    id: "srv_Wash_Blow-dry",
-    name: "Wash & Blow-dry",
-    duration: "45 mins",
-    price: 499,
-    description:
-      "A refreshing wash and professional blow-dry for smooth, beautifully styled hair.",
-    category: "haircuts",
-    bookingLink:
-      "https://www.bokadirekt.se/boka-tjanst/igho-godwin-38420/tvatta-och-fona-1304784?ss=1304784&utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZnRzaAVa_o9leHRuA2FlbQIxMQBwZG9mAmZkaWQWURvzA0Jt7hXVCQvnHciOKbbAseaiMXNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp9YeNQHr5jcFFquqqfzg781YNZ49RziC5FeynBYc5V99WcMZln0JZiB6qEQZ_aem_yAFVHe4tgKqqZtsy2YwvzA",
-  },
+  // {
+  //   id: "srv_Wash_Blow-dry",
+  //   name: "Wash & Blow-dry",
+  //   duration: "45 mins",
+  //   price: 499,
+  //   description:
+  //     "A refreshing wash and professional blow-dry for smooth, beautifully styled hair.",
+  //   category: "haircuts",
+  //   bookingLink:
+  //     "https://www.bokadirekt.se/boka-tjanst/igho-godwin-38420/tvatta-och-fona-1304784?ss=1304784&utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZnRzaAVa_o9leHRuA2FlbQIxMQBwZG9mAmZkaWQWURvzA0Jt7hXVCQvnHciOKbbAseaiMXNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp9YeNQHr5jcFFquqqfzg781YNZ49RziC5FeynBYc5V99WcMZln0JZiB6qEQZ_aem_yAFVHe4tgKqqZtsy2YwvzA",
+  // },
   // {
   //   id: "srv_Hydration_Conditioning_Treatment",
   //   name: "Hydration & Conditioning Treatment",
