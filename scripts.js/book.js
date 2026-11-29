@@ -312,3 +312,16 @@ pills.forEach((pill) => {
 
 // Run single initialization on page load
 handleUrlRouting();
+
+
+document.addEventListener("DOMContentLoaded", () => {
+  document.addEventListener("selectstart", (e) => {
+    if (!e.target.closest('input, textarea, [contenteditable="true"]')) {
+      e.preventDefault();
+    }
+  });
+
+  document.addEventListener("dragstart", (e) => {
+    e.preventDefault();
+  });
+});

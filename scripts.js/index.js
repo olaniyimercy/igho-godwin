@@ -43,29 +43,12 @@ window.addEventListener("scroll", () => {
 (function () {
   const reviews = [
     {
-      quote:
-        "I am very happy with my visit! Igho was super nice and very good at his job. He took my wishes into account but also gave suggestions on what he thought would suit. I also got the best head massage I have ever had! When I was there I got a great blow out but have now also experienced that my natural curls are nicer than they have been in a long time after the cut.",
-      author: "— Lisa Lilja",
+      quote: "Always a pleasure to visit Igho!",
+      author: "— Filip Hellander",
     },
     {
-      quote:
-        "Absolutely fantastic welcome from the owner! As soon as you step in you feel welcome with a cup of tea or coffee. Igho himself is incredibly professional and nice, really has nothing to complain about regarding the haircut itself, the place itself is very nicely organized and cleaned with a nice style, you can tell that he puts his soul into it.",
-      author: "— Jonatan Gustavsson",
-    },
-    {
-      quote:
-        "Fantastic hairdresser! Uses organic and vegan products without unnecessary chemicals. Both service and treatment/cutting were beyond all expectations and the absolute best I've had in Gothenburg.",
-      author: "— Linnea Savik",
-    },
-    {
-      quote:
-        "Recommend Igho! Very nice welcome and the service was really top notch! Really good I'm super satisfied and will go there again.",
-      author: "— Emilia Mikaelsson",
-    },
-    {
-      quote:
-        "Amazing service and super nice and talented staff. Best hairdresser I've been to.",
-      author: "— Elin Lokrantz",
+      quote: "Absolutely the best hairdresser and great products",
+      author: "— Johny Tiikkaja",
     },
     {
       quote:
@@ -87,12 +70,14 @@ window.addEventListener("scroll", () => {
       author: "— Peter Sjöström",
     },
     {
-      quote: "Always a pleasure to visit Igho!",
-      author: "— Filip Hellander",
+      quote:
+        "Recommend Igho! Very nice welcome and the service was really top notch! Really good I'm super satisfied and will go there again.",
+      author: "— Emilia Mikaelsson",
     },
     {
-      quote: "Absolutely the best hairdresser and great products",
-      author: "— Johny Tiikkaja",
+      quote:
+        "Amazing service and super nice and talented staff. Best hairdresser I've been to.",
+      author: "— Elin Lokrantz",
     },
     {
       quote: "Read More",
@@ -262,3 +247,16 @@ window.addEventListener("scroll", () => {
   // Start auto-slide loop
   animId = requestAnimationFrame(step);
 })();
+
+
+document.addEventListener("DOMContentLoaded", () => {
+  document.addEventListener("selectstart", (e) => {
+    if (!e.target.closest('input, textarea, [contenteditable="true"]')) {
+      e.preventDefault();
+    }
+  });
+
+  document.addEventListener("dragstart", (e) => {
+    e.preventDefault();
+  });
+});

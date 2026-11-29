@@ -23,10 +23,6 @@ body {
   font-family: var(--font-sans);
   color: var(--text-dark);
   padding: 0 42px 32px 42px;
-  -webkit-user-select: none;
-  -moz-user-select: none;
-  -ms-user-select: none;
-  user-select: none;
 }
 
 .philosophy-page-section {
@@ -103,7 +99,7 @@ body {
 .welcome-text {
   color: var(--text-dark);
   font-weight: 500;
-  margin-top: 24px;
+  /* margin-top: 24px; */
 }
 
 .eyebrow-line {
@@ -367,4 +363,28 @@ body {
     background-image: url("/images/Luxurious\ Salon\ Shampoo\ Experience.png");
     
   }
+}
+
+
+/* Disable text selection across the entire website */
+html,
+body,
+body * {
+  -webkit-user-select: none !important;
+  -moz-user-select: none !important;
+  -ms-user-select: none !important;
+  user-select: none !important;
+}
+
+/* Keep form fields editable */
+input,
+textarea,
+[contenteditable="true"] {
+  -webkit-user-select: text !important;
+  user-select: text !important;
+}
+
+/* Prevent image dragging */
+img {
+  -webkit-user-drag: none;
 }
