@@ -6,7 +6,7 @@ const categoryDefinitions = [
     headerHtml: `
         <div class="category-intro-banner">
           <h3>Haircuts</h3>
-          <h4>(Gender Neutral)</h4>
+          <!--<h4>(Gender Neutral)</h4>-->
           <div class="tagline">We do not destroy. We maintain.</div>
           <p>Hair washing and relaxing head massage are included with every haircut. No colouring services.</p>
         </div>
