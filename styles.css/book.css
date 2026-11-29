@@ -17,6 +17,13 @@
   padding: 0;
 }
 
+body {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
 .booking-overlay {
   /* position: fixed; */
   inset: 0;

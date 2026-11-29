@@ -23,6 +23,10 @@ body {
   font-family: var(--font-sans);
   color: var(--text-dark);
   padding: 0 42px 32px 42px;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
 }
 
 .philosophy-page-section {

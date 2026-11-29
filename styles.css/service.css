@@ -8,6 +8,13 @@
   padding: 0;
 }
 
+body {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
 .services-main {
   background-color: #f7f6f4;
   color: #1a1a1a;
