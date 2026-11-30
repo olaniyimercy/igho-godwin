@@ -1509,7 +1509,7 @@ body {
 .lightwidget-widget {
   transition: min-height 0.3s ease;
   /* Smooth layout shift adjustment */
-  min-height: 300px;
+  min-height: auto;
   /* Prevents layout collapse before script loads */
 }
 
