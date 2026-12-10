@@ -36,7 +36,6 @@ window.addEventListener("scroll", () => {
   }
 });
 
-
 (function () {
   const reviews = [
     {
@@ -44,18 +43,18 @@ window.addEventListener("scroll", () => {
       author: "— Filip Hellander",
     },
     {
-      quote: "Absolutely the best hairdresser and great products",
-      author: "— Johny Tiikkaja",
-    },
-    {
-      quote:
-        "Wow, right there for the first time! Super professionals! Recommend to everyone!!",
-      author: "— Peter Runnestig",
-    },
-    {
       quote:
         "Loved this place! Clean concept with organic products - healthy for both the customer and the environment. Best salon experience I've had in 3 years! Bravo x",
       author: "— Sarah Hedin",
+    },
+    {
+      quote:
+        "Recommend Igho! Very nice welcome and the service was really top notch! Really good I'm super satisfied and will go there again.",
+      author: "— Emilia Mikaelsson",
+    },
+    {
+      quote: "Absolutely the best hairdresser and great products",
+      author: "— Johny Tiikkaja",
     },
     {
       quote: "Professional, friendly and sustainable! Highly recommended!",
@@ -68,8 +67,8 @@ window.addEventListener("scroll", () => {
     },
     {
       quote:
-        "Recommend Igho! Very nice welcome and the service was really top notch! Really good I'm super satisfied and will go there again.",
-      author: "— Emilia Mikaelsson",
+        "Wow, right there for the first time! Super professionals! Recommend to everyone!!",
+      author: "— Peter Runnestig",
     },
     {
       quote:
@@ -98,7 +97,6 @@ window.addEventListener("scroll", () => {
     }
   });
 
-  
   function updateReview(index) {
     const review = reviews[index];
 
@@ -242,7 +240,6 @@ window.addEventListener("scroll", () => {
   // Start auto-slide loop
   animId = requestAnimationFrame(step);
 })();
-
 
 document.addEventListener("DOMContentLoaded", () => {
   document.addEventListener("selectstart", (e) => {
