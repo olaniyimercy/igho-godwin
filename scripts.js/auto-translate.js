@@ -8,7 +8,6 @@ function googleTranslateElementInit() {
     "google_translate_element",
   );
 
-  // Apply Swedish after Google Translate initializes
   setTimeout(() => {
     const selectEl = document.querySelector(".goog-te-combo");
 
@@ -28,7 +27,6 @@ function googleTranslateElementInit() {
     document.head.appendChild(gtScript);
   }
 
-  // Hide Google Translate banner & popups underground
   const suppressGoogleUI = () => {
     document.body.style.top = "0px";
     document.body.style.position = "static";

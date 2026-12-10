@@ -21,11 +21,9 @@
   hamburgerBtn.addEventListener("click", toggleMenu);
   navBackdrop.addEventListener("click", closeMenu);
 
-  // Auto-close when clicking any link
   links.forEach((link) => link.addEventListener("click", closeMenu));
 })();
 
-// Optional: adds the .scrolled class only after the user starts scrolling down
 window.addEventListener("scroll", () => {
   const header =
     document.querySelector("header") || document.querySelector(".site-header");
@@ -38,7 +36,6 @@ window.addEventListener("scroll", () => {
   }
 });
 
-// INTERACTIVE CAROUSEL SCRIPT
 
 (function () {
   const reviews = [
@@ -93,7 +90,6 @@ window.addEventListener("scroll", () => {
   let currentIndex = 0;
   let isAnimating = false;
 
-  // Set initial transition styles
   [quoteEl, authorEl].forEach((el) => {
     if (el) {
       el.style.transition =
@@ -102,7 +98,7 @@ window.addEventListener("scroll", () => {
     }
   });
 
-  // Function to display review content
+  
   function updateReview(index) {
     const review = reviews[index];
 
@@ -124,7 +120,6 @@ window.addEventListener("scroll", () => {
     authorEl.textContent = review.author;
   }
 
-  // Slide to another review
   function slideToReview(nextIndex) {
     if (
       isAnimating ||
